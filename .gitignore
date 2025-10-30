@@ -96,3 +96,20 @@ coverage.xml
 .env
 
 **/.claude/settings.local.json
+
+# Hummingbot data files - ИГНОРИРОВАТЬ
+/logs/
+/data/
+/cache/
+*.sqlite
+*.db
+temp/
+__pycache__/
+*.pyc
+
+
+# Hummingbot config files - ОСТАВИТЬ ТОЛЬКО СТРАТЕГИИ
+/conf/*
+!/conf/strategies/
+/conf/strategies/*
+!/conf/strategies/*.yml
